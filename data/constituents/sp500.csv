@@ -13,7 +13,6 @@ sp500,ADP,Automatic Data Processing,Industrials,Human Resource & Employment Serv
 sp500,ADSK,Autodesk,Information Technology,Application Software,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,AEE,Ameren,Utilities,Multi-Utilities,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,AEP,American Electric Power,Utilities,Electric Utilities,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
-sp500,AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,AFL,Aflac,Financials,Life & Health Insurance,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,AIG,American International Group,Financials,Multi-line Insurance,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,AIZ,Assurant,Financials,Multi-line Insurance,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
@@ -389,6 +388,7 @@ sp500,REG,Regency Centers,Real Estate,Retail REITs,https://en.wikipedia.org/wiki
 sp500,REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,RF,Regions Financial Corporation,Financials,Regional Banks,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+sp500,RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,RMD,ResMed,Health Care,Health Care Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
@@ -406,6 +406,7 @@ sp500,SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,htt
 sp500,SKYD,Skydance,Communication Services,Movies & Entertainment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+sp500,SN,SharkNinja,Consumer Discretionary,Household Appliances,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,SNPS,Synopsys,Information Technology,Application Software,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
@@ -428,7 +429,6 @@ sp500,SYY,Sysco,Consumer Staples,Food Distributors,https://en.wikipedia.org/wiki
 sp500,T,AT&T,Communication Services,Integrated Telecommunication Services,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,TDG,TransDigm Group,Industrials,Aerospace & Defense,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
-sp500,TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,TFC,Truist Financial,Financials,Diversified Banks,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
