@@ -39,7 +39,6 @@ sp500,APH,Amphenol,Information Technology,Electronic Components,https://en.wikip
 sp500,APO,Apollo Global Management,Financials,Asset Management & Custody Banks,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,APP,AppLovin,Communication Services,Advertising,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
-sp500,ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,ARES,Ares Management,Financials,Asset Management & Custody Banks,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,ATO,Atmos Energy,Utilities,Gas Utilities,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,AVGO,Broadcom,Information Technology,Semiconductors,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
@@ -281,6 +280,7 @@ sp500,LIN,Linde plc,Materials,Industrial Gases,https://en.wikipedia.org/wiki/Lis
 sp500,LITE,Lumentum,Information Technology,Communications Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,LLY,Lilly (Eli),Health Care,Pharmaceuticals,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,LMT,Lockheed Martin,Industrials,Aerospace & Defense,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+sp500,LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,LNT,Alliant Energy,Utilities,Electric Utilities,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
@@ -307,7 +307,6 @@ sp500,MLM,Martin Marietta Materials,Materials,Construction Materials,https://en.
 sp500,MMM,3M,Industrials,Industrial Conglomerates,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,MO,Altria,Consumer Staples,Tobacco,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
-sp500,MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,MPWR,Monolithic Power Systems,Information Technology,Semiconductors,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,MRK,Merck & Co.,Health Care,Pharmaceuticals,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
@@ -391,6 +390,7 @@ sp500,RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,http
 sp500,RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,RMD,ResMed,Health Care,Health Care Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
+sp500,ROIV,Roivant Sciences,Health Care,Biotechnology,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
 sp500,ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies
